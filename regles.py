@@ -97,10 +97,7 @@ honeypot_couleur = "bleu"
 # Tu modifies ce qu'il y a DANS chaque bloc. Garde la ligne return à la fin.
 # afficher("texte") : écrit un message en haut de l'écran ; afficher("texte", "danger") : en rouge,
 #                     afficher("texte", "info") : en bleu
-# envoyer("ver")
-    if numero >= 4:
-        for i in range(numero // 2):
-            envoyer("ver")    : dans quand_paquet_touche et quand_paquet_bloque, le paquet
+# envoyer("ver")    : dans quand_paquet_touche et quand_paquet_bloque, le paquet
 #                     apparaît là où se trouvait le paquet touché ou bloqué
 
 # Une défense touche un paquet.
