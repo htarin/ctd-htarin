@@ -1,4 +1,4 @@
-﻿# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Copyright (C) 2026 Florent « fls » Sautour et Sébastien « sebthar » Tharaud
 #
 #   ____ _____ ____
@@ -130,7 +130,12 @@ def quand_vague_commence(numero):
 #   numero : le numéro de la vague     vie : la vie qui reste au serveur
 #   on renvoie les crédits de bonus (0 = pas de bonus)
 def quand_vague_finie(numero, vie):
-    bonus = 0
+    if vie == vie_serveur:
+        bonus = 30
+    elif vie >= 10:
+        bonus = 15
+    else:
+        bonus = 0
     return bonus
 
 
